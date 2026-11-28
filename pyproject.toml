@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rubric-kit"
+version = "0.1.0"
+description = "Write LLM-evaluation rubrics in YAML, score model outputs and measure reviewer agreement."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Akash Sharma" }]
+requires-python = ">=3.9"
+dependencies = ["PyYAML>=6.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+rubric-kit = "rubric_kit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
